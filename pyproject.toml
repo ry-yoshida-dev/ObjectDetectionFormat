@@ -19,7 +19,7 @@ classifiers = [
 ]
 dependencies = [
     "numpy>=2.0",
-    "geometry>=0.2.2",
+    "geometry>=0.3.0",
     "file-handler>=0.3.1",
 ]
 

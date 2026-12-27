@@ -1,4 +1,5 @@
 from .annotation import AnnotationDataset, ImageAnnotation, ImageSize, ObjectAnnotation
+from .classes import Coco80Class, Coco90Class, Objects365Class
 from .writer import (
     AnnotationFormat,
     AnnotationWriter,
@@ -13,12 +14,15 @@ __all__ = [
     "AnnotationDataset",
     "AnnotationFormat",
     "AnnotationWriter",
+    "Coco80Class",
+    "Coco90Class",
     "CocoWriter",
     "CreateMlWriter",
     "ImageAnnotation",
     "ImageSize",
     "LabelMeWriter",
     "ObjectAnnotation",
+    "Objects365Class",
     "PascalVocWriter",
     "YoloWriter",
 ]
