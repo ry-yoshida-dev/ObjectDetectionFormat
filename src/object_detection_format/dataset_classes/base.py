@@ -9,7 +9,7 @@ from array_type import Int64Array
 
 class DatasetClass(IntEnum):
     """
-    One object class of a public dataset, whose value is its number: the base of ``Coco80Class`` and the others.
+    One object class of a dataset, whose value is its number: the base of ``Coco80Class`` and the others.
 
     Names are matched by spelling them as a member: upper case, with every run of other characters as one ``_``. So
     ``"stop sign"``, ``"Stop Sign"`` and ``"stop_sign"`` all find ``STOP_SIGN``, and aliases are found too.

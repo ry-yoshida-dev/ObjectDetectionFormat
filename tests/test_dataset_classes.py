@@ -1,7 +1,7 @@
 import numpy as np
 import pytest
 
-from object_detection_format import Coco80Class, Coco90Class, DatasetClass, Objects365Class
+from object_detection_format import Coco80Class, Coco90Class, DatasetClass, Objects365Class, PersonClass
 
 UNUSED_COCO_NUMBERS = {12, 26, 29, 30, 45, 66, 68, 69, 71, 83}
 
@@ -65,3 +65,9 @@ def test_indices_of_keeps_the_order_and_names_what_is_unknown() -> None:
     assert Coco80Class.indices_of([]).shape == (0,)
     with pytest.raises(KeyError, match="unicorn"):
         _ = Coco80Class.indices_of(["person", "unicorn"])
+
+
+def test_person_class_is_the_only_class_and_starts_at_zero() -> None:
+    assert PersonClass.labels() == ("person",)
+    assert PersonClass.category_ids().tolist() == [0]
+    assert PersonClass.find("Person") is PersonClass.PERSON

@@ -1,6 +1,10 @@
 # Changelog
 
-## Unreleased
+## [0.3.0] - Unreleased
+
+### Added
+
+- `PersonClass`, the single class of detectors trained to find people only.
 
 ### Changed
 

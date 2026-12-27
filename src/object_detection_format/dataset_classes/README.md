@@ -9,7 +9,7 @@ The object classes of public detection datasets and their numbers, as enums deri
 | Component | Description |
 | --------- | ----------- |
 | [base.py](./base.py) | `DatasetClass`: base of every enum, with names to show, lookup by name and the numbers dataset files use. |
-| [datasets/](./datasets/README.md) | `Coco80Class`, `Coco90Class` and `Objects365Class`. |
+| [datasets/](./datasets/README.md) | `Coco80Class`, `Coco90Class`, `Objects365Class` and `PersonClass`. |
 
 ## Examples
 
