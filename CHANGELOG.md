@@ -1,5 +1,15 @@
 # Changelog
 
+## [0.2.0] - Unreleased
+
+### Added
+
+- `DatasetClass`, the base of `Coco80Class`, `Coco90Class` and `Objects365Class`: `label`, `category_id`, `labels()`, `category_ids()`, `find(name)` and `indices_of(names)`.
+
+### Changed
+
+- The enums are in `dataset_classes/`; names imported from `object_detection_format` are unchanged.
+
 ## [0.1.1] - 2026-12-27
 
 ### Changed

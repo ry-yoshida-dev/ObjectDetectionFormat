@@ -7,7 +7,7 @@ resolution-markers = [
 ]
 
 [options]
-exclude-newer = "2026-12-20T00:28:49.496073Z"
+exclude-newer = "2026-12-20T00:30:19.11077Z"
 exclude-newer-span = "P7D"
 
 [options.exclude-newer-package]
@@ -440,6 +440,7 @@ name = "object-detection-format"
 version = "0.1.1"
 source = { editable = "." }
 dependencies = [
+    { name = "array-type" },
     { name = "file-handler" },
     { name = "geometry" },
     { name = "numpy" },
@@ -455,6 +456,7 @@ dev = [
 
 [package.metadata]
 requires-dist = [
+    { name = "array-type", specifier = ">=0.1.0", index = "https://ry-yoshida-dev.github.io/python-index/simple/" },
     { name = "basedpyright", marker = "extra == 'dev'", specifier = ">=1.40" },
     { name = "file-handler", specifier = ">=0.3.1", index = "https://ry-yoshida-dev.github.io/python-index/simple/" },
     { name = "geometry", specifier = ">=0.3.0", index = "https://ry-yoshida-dev.github.io/python-index/simple/" },

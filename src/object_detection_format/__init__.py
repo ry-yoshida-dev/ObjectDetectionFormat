@@ -1,5 +1,6 @@
 from .annotation import AnnotationDataset, ImageAnnotation, ImageSize, ObjectAnnotation
-from .classes import Coco80Class, Coco90Class, Objects365Class
+from .dataset_class import DatasetClass
+from .dataset_classes import Coco80Class, Coco90Class, Objects365Class
 from .writer import (
     AnnotationFormat,
     AnnotationWriter,
@@ -18,6 +19,7 @@ __all__ = [
     "Coco90Class",
     "CocoWriter",
     "CreateMlWriter",
+    "DatasetClass",
     "ImageAnnotation",
     "ImageSize",
     "LabelMeWriter",

@@ -1,7 +1,7 @@
-from enum import IntEnum
+from ..dataset_class import DatasetClass
 
 
-class Coco90Class(IntEnum):
+class Coco90Class(DatasetClass):
     """
     The numbers 1 to 90 Microsoft COCO gives object classes, the ``category_id`` of its annotation and result files.
 

@@ -16,7 +16,7 @@ written with [FileHandler](https://github.com/ry-yoshida-dev/FileHandler).
 | Create ML | `annotations.json` | center `x, y, width, height` pixels |
 
 The class numbers of COCO and Objects365 are the enums `Coco80Class`, `Coco90Class` and `Objects365Class`; see
-[classes](src/object_detection_format/classes/README.md).
+[dataset_classes](src/object_detection_format/dataset_classes/README.md).
 
 See [src/object_detection_format](src/object_detection_format/README.md) for the package layout.
 

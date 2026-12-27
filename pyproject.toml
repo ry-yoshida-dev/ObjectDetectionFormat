@@ -20,6 +20,7 @@ classifiers = [
 dependencies = [
     "numpy>=2.0",
     "geometry>=0.3.0",
+    "array-type>=0.1.0",
     "file-handler>=0.3.1",
 ]
 
@@ -64,3 +65,4 @@ url = "https://ry-yoshida-dev.github.io/python-index/simple/"
 [tool.uv.sources]
 file-handler = {index = "ry-yoshida-dev"}
 geometry = {index = "ry-yoshida-dev"}
+array-type = {index = "ry-yoshida-dev"}

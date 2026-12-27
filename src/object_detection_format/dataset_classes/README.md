@@ -1,8 +1,8 @@
-# classes
+# dataset_classes
 
 ## Overview
 
-The object classes of public detection datasets and their numbers, as plain `IntEnum`s.
+The object classes of public detection datasets and their numbers, as enums deriving from `DatasetClass`.
 
 COCO has two numberings, and mixing them up selects the wrong classes: models usually output `Coco80Class` (0 to 79), while COCO annotation and result files use `Coco90Class` (1 to 90, ten of them unused).
 
@@ -20,4 +20,8 @@ COCO has two numberings, and mixing them up selects the wrong classes: models us
 is_person = class_indices == Coco80Class.PERSON
 category_id = Coco80Class.STOP_SIGN.coco90  # Coco90Class.STOP_SIGN, 13
 Coco80Class.MOTORBIKE is Coco80Class.MOTORCYCLE  # True
+Coco80Class.STOP_SIGN.label  # "stop sign"
+Coco80Class.find("Stop Sign")  # Coco80Class.STOP_SIGN
+is_vehicle = np.isin(class_indices, Coco80Class.indices_of(["car", "bus", "truck"]))
+category_ids = Coco80Class.category_ids()[class_indices]  # for a COCO result file
 ```

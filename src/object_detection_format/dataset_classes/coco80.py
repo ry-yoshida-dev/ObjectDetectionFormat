@@ -1,9 +1,10 @@
-from enum import IntEnum
+from typing import override
 
+from ..dataset_class import DatasetClass
 from .coco90 import Coco90Class
 
 
-class Coco80Class(IntEnum):
+class Coco80Class(DatasetClass):
     """
     The 80 object classes of Microsoft COCO numbered 0 to 79 without gaps, as most detection models output them.
 
@@ -110,3 +111,16 @@ class Coco80Class(IntEnum):
             Member of the same name.
         """
         return Coco90Class[self.name]
+
+    @property
+    @override
+    def category_id(self) -> int:
+        """
+        Number of the class in COCO files.
+
+        Returns
+        -------
+        int
+            Value of ``coco90``.
+        """
+        return self.coco90.value

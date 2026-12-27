@@ -1,7 +1,9 @@
-from enum import IntEnum
+from typing import override
+
+from ..dataset_class import DatasetClass
 
 
-class Objects365Class(IntEnum):
+class Objects365Class(DatasetClass):
     """
     The 365 object classes of Objects365 v2 numbered 0 to 364, as detection models output them.
 
@@ -388,3 +390,16 @@ class Objects365Class(IntEnum):
     COSMETICS_MIRROR = 362
     CURLING = 363
     TABLE_TENNIS = 364
+
+    @property
+    @override
+    def category_id(self) -> int:
+        """
+        Number of the class in Objects365 files, which count from 1.
+
+        Returns
+        -------
+        int
+            The value plus 1.
+        """
+        return self.value + 1
