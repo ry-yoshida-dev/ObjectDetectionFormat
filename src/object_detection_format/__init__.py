@@ -1,6 +1,5 @@
 from .annotation import AnnotationDataset, ImageAnnotation, ImageSize, ObjectAnnotation
-from .dataset_class import DatasetClass
-from .dataset_classes import Coco80Class, Coco90Class, Objects365Class
+from .dataset_classes import Coco80Class, Coco90Class, DatasetClass, Objects365Class
 from .writer import (
     AnnotationFormat,
     AnnotationWriter,

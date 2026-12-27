@@ -1,6 +1,6 @@
 from typing import override
 
-from ..dataset_class import DatasetClass
+from ..base import DatasetClass
 
 
 class Objects365Class(DatasetClass):

@@ -4,15 +4,12 @@
 
 The object classes of public detection datasets and their numbers, as enums deriving from `DatasetClass`.
 
-COCO has two numberings, and mixing them up selects the wrong classes: models usually output `Coco80Class` (0 to 79), while COCO annotation and result files use `Coco90Class` (1 to 90, ten of them unused).
-
 ## Components
 
 | Component | Description |
 | --------- | ----------- |
-| [coco80.py](./coco80.py) | `Coco80Class`: the 80 COCO classes numbered without gaps, as models output them; `coco90` gives the dataset's number. |
-| [coco90.py](./coco90.py) | `Coco90Class`: the numbers COCO files use. |
-| [objects365.py](./objects365.py) | `Objects365Class`: the 365 classes of Objects365 v2 as models output them; its files use the number plus 1. |
+| [base.py](./base.py) | `DatasetClass`: base of every enum, with names to show, lookup by name and the numbers dataset files use. |
+| [datasets/](./datasets/README.md) | `Coco80Class`, `Coco90Class` and `Objects365Class`. |
 
 ## Examples
 

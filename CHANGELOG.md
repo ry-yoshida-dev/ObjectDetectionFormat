@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### Changed
+
+- `DatasetClass` is in `dataset_classes/base.py` and the enums are in `dataset_classes/datasets/`. Names imported from `object_detection_format` are unchanged.
+
 ## [0.2.0] - 2026-12-27
 
 ### Added

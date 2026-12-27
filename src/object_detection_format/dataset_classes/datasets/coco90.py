@@ -1,4 +1,4 @@
-from ..dataset_class import DatasetClass
+from ..base import DatasetClass
 
 
 class Coco90Class(DatasetClass):

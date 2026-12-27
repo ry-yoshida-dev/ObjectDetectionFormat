@@ -1,6 +1,6 @@
 from typing import override
 
-from ..dataset_class import DatasetClass
+from ..base import DatasetClass
 from .coco90 import Coco90Class
 
 
