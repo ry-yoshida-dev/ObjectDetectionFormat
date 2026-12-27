@@ -1,6 +1,6 @@
 from enum import IntEnum
 
-from .coco90_class import Coco90Class
+from .coco90 import Coco90Class
 
 
 class Coco80Class(IntEnum):

@@ -11,9 +11,9 @@ boxes outside the image, unknown classes) is rejected at construction.
 | Component | Description |
 | --------- | ----------- |
 | [image_size.py](./image_size.py) | `ImageSize`: image width, height and channel count, and whether a box fits inside. |
-| [object_annotation.py](./object_annotation.py) | `ObjectAnnotation`: `Box2D`, class name and optional confidence. |
-| [image_annotation.py](./image_annotation.py) | `ImageAnnotation`: image path, size and its objects. |
-| [annotation_dataset.py](./annotation_dataset.py) | `AnnotationDataset`: images and the ordered class list defining class ids. |
+| [object.py](./object.py) | `ObjectAnnotation`: `Box2D`, class name and optional confidence. |
+| [image.py](./image.py) | `ImageAnnotation`: image path, size and its objects. |
+| [dataset.py](./dataset.py) | `AnnotationDataset`: images and the ordered class list defining class ids. |
 
 ## Examples
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## [0.1.1] - Unreleased
+
+### Changed
+
+- Modules are named without repeating their folder, such as `classes/coco80.py`. Names imported from `object_detection_format` are unchanged.
+
 ## [0.1.0] - 2026-12-27
 
 ### Added

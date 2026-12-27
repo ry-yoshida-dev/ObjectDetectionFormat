@@ -10,9 +10,9 @@ COCO has two numberings, and mixing them up selects the wrong classes: models us
 
 | Component | Description |
 | --------- | ----------- |
-| [coco80_class.py](./coco80_class.py) | `Coco80Class`: the 80 COCO classes numbered without gaps, as models output them; `coco90` gives the dataset's number. |
-| [coco90_class.py](./coco90_class.py) | `Coco90Class`: the numbers COCO files use. |
-| [objects365_class.py](./objects365_class.py) | `Objects365Class`: the 365 classes of Objects365 v2 as models output them; its files use the number plus 1. |
+| [coco80.py](./coco80.py) | `Coco80Class`: the 80 COCO classes numbered without gaps, as models output them; `coco90` gives the dataset's number. |
+| [coco90.py](./coco90.py) | `Coco90Class`: the numbers COCO files use. |
+| [objects365.py](./objects365.py) | `Objects365Class`: the 365 classes of Objects365 v2 as models output them; its files use the number plus 1. |
 
 ## Examples
 

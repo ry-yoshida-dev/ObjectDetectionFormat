@@ -2,7 +2,7 @@ from collections.abc import Iterable
 from dataclasses import dataclass
 from functools import cached_property
 
-from .image_annotation import ImageAnnotation
+from .image import ImageAnnotation
 
 
 @dataclass(frozen=True, eq=False)

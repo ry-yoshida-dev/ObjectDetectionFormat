@@ -2,7 +2,7 @@ from dataclasses import dataclass
 from pathlib import Path
 
 from .image_size import ImageSize
-from .object_annotation import ObjectAnnotation
+from .object import ObjectAnnotation
 
 
 @dataclass(frozen=True, eq=False)
