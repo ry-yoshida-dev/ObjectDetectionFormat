@@ -7,7 +7,7 @@ resolution-markers = [
 ]
 
 [options]
-exclude-newer = "2026-12-20T01:09:17.259273Z"
+exclude-newer = "2026-12-21T00:16:06.401753Z"
 exclude-newer-span = "P7D"
 
 [options.exclude-newer-package]
@@ -130,16 +130,16 @@ wheels = [
 
 [[package]]
 name = "file-handler"
-version = "0.3.1"
+version = "0.4.0"
 source = { registry = "https://ry-yoshida-dev.github.io/python-index/simple/" }
-sdist = { url = "https://github.com/ry-yoshida-dev/FileHandler/releases/download/v0.3.1/file_handler-0.3.1.tar.gz", hash = "sha256:447b313179d2c910936749960acc738a075f8a8f50ddaf3df119ad17ade8602e" }
+sdist = { url = "https://github.com/ry-yoshida-dev/FileHandler/releases/download/v0.4.0/file_handler-0.4.0.tar.gz", hash = "sha256:ca9f7aaa3dc0d5da36d9797aab06bc2c710957bb53f77003e3ef962d0c3399e9" }
 wheels = [
-    { url = "https://github.com/ry-yoshida-dev/FileHandler/releases/download/v0.3.1/file_handler-0.3.1-py3-none-any.whl", hash = "sha256:93b5ab4aeb77a7a800ebc82fd9234d2fc712e95aead9d8282a3be941ba254b68" },
+    { url = "https://github.com/ry-yoshida-dev/FileHandler/releases/download/v0.4.0/file_handler-0.4.0-py3-none-any.whl", hash = "sha256:f7ad3179ffbe7d2c699ed2c26d801ad0f7329381f9e8f11af5b696e413e40596" },
 ]
 
 [[package]]
 name = "geometry"
-version = "0.3.0"
+version = "0.4.0"
 source = { registry = "https://ry-yoshida-dev.github.io/python-index/simple/" }
 dependencies = [
     { name = "array-type" },
@@ -151,9 +151,9 @@ dependencies = [
     { name = "shapely" },
     { name = "units" },
 ]
-sdist = { url = "https://github.com/ry-yoshida-dev/Geometry/releases/download/v0.3.0/geometry-0.3.0.tar.gz", hash = "sha256:f1d3107d53c8ea55e38f0f477b6a5b371bff8709608c46e0c0505a46907c3006" }
+sdist = { url = "https://github.com/ry-yoshida-dev/Geometry/releases/download/v0.4.0/geometry-0.4.0.tar.gz", hash = "sha256:1d88440b66f1fb7f9f99413a33ed48c051f2534d5756f518c9d38b9ced093773" }
 wheels = [
-    { url = "https://github.com/ry-yoshida-dev/Geometry/releases/download/v0.3.0/geometry-0.3.0-py3-none-any.whl", hash = "sha256:ca10ae23a415f36ee0befb6a8a320e774b8c5bc6924422b2f3da4c0ba9e8bef3" },
+    { url = "https://github.com/ry-yoshida-dev/Geometry/releases/download/v0.4.0/geometry-0.4.0-py3-none-any.whl", hash = "sha256:4cb8d21dbf4692b21c28c0d00c2dbef968786a0baf1c1c89622087739d7d178e" },
 ]
 
 [[package]]
@@ -521,15 +521,15 @@ wheels = [
 
 [[package]]
 name = "rotation"
-version = "0.1.0"
+version = "0.4.0"
 source = { registry = "https://ry-yoshida-dev.github.io/python-index/simple/" }
 dependencies = [
     { name = "array-type" },
     { name = "numpy" },
 ]
-sdist = { url = "https://github.com/ry-yoshida-dev/Rotation/releases/download/v0.1.0/rotation-0.1.0.tar.gz", hash = "sha256:eb84454fc26fce536bfe32961a26f4dc89d7a74d81c3fee93561ec0134e4aa81" }
+sdist = { url = "https://github.com/ry-yoshida-dev/Rotation/releases/download/v0.4.0/rotation-0.4.0.tar.gz", hash = "sha256:bccf0037a9814cefc973babc986b6fa5a92a00f1d8919766f7f357581ab1a333" }
 wheels = [
-    { url = "https://github.com/ry-yoshida-dev/Rotation/releases/download/v0.1.0/rotation-0.1.0-py3-none-any.whl", hash = "sha256:b74eb285642e7314123daee4c9039ddf346010c53930c073b2b466905fb6dbe7" },
+    { url = "https://github.com/ry-yoshida-dev/Rotation/releases/download/v0.4.0/rotation-0.4.0-py3-none-any.whl", hash = "sha256:4b8c46852b3d327acaa7e04d901e4b12ca224fafc1bae3dd01f00957f59fe0a2" },
 ]
 
 [[package]]
@@ -704,13 +704,13 @@ wheels = [
 
 [[package]]
 name = "units"
-version = "0.1.0"
+version = "0.2.0"
 source = { registry = "https://ry-yoshida-dev.github.io/python-index/simple/" }
 dependencies = [
     { name = "array-type" },
     { name = "numpy" },
 ]
-sdist = { url = "https://github.com/ry-yoshida-dev/Units/releases/download/v0.1.0/units-0.1.0.tar.gz", hash = "sha256:e9584183bb95a9eb14169932bd07053181f490244498d43882984aa854c9638b" }
+sdist = { url = "https://github.com/ry-yoshida-dev/Units/releases/download/v0.2.0/units-0.2.0.tar.gz", hash = "sha256:8ee2bf36786f865b6a4c9501224689b49939ab48960864661c37ec8bd9bafc7b" }
 wheels = [
-    { url = "https://github.com/ry-yoshida-dev/Units/releases/download/v0.1.0/units-0.1.0-py3-none-any.whl", hash = "sha256:96a0f2daf18f010ec52383dd61f0ec7ca19def21545b20ecd994a409318d4487" },
+    { url = "https://github.com/ry-yoshida-dev/Units/releases/download/v0.2.0/units-0.2.0-py3-none-any.whl", hash = "sha256:e3420aefe9ce11f8f3d981adfdd2bac298970d3c33db0e7febfa66c6a7e707fa" },
 ]
